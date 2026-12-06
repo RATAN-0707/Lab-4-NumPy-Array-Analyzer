@@ -179,4 +179,45 @@ Topper: Nikhil 70.00
 Students passed: 2
 Failed students: Bina
 
+## Q6: Sales Data Analysis and Category Report
 
+Sample 1 (repeated product names)
+Input:
+4
+Pen Stationery 2 10.00
+Book Stationery 1 50.00
+Bag Accessories 3 15.50
+Pen Stationery 5 10.00
+Output:
+Total revenue: 166.50
+Highest revenue product: Pen 70.00
+Category revenue:
+Accessories 46.50
+Stationery 120.00
+
+Sample 2 (tied product revenue)
+Input:
+4
+Cup Kitchen 2 25.00
+Plate Kitchen 1 50.00
+Shirt Clothing 1 30.00
+Cap Clothing 2 15.00
+Output:
+Total revenue: 160.00
+Highest revenue product: Cup 50.00
+Category revenue:
+Clothing 60.00
+Kitchen 100.00
+
+Sample 3 (zero price and a single product)
+Input:
+3
+Mug Kitchen 3 4.50
+Lamp Home 2 0.00
+Chair Home 1 75.25
+Output:
+Total revenue: 88.75
+Highest revenue product: Chair 75.25
+Category revenue:
+Home 75.25
+Kitchen 13.50
