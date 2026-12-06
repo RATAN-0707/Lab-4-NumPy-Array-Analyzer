@@ -109,4 +109,34 @@ Missing values filled: 0
 Math 80.00
 Science 70.00
 
+## Q4: Sales Visualization with Matplotlib and Seaborn
 
+Sample 1
+Input:
+3
+North 120.5
+South 98
+East 150
+Output:
+Total sales: 368.50
+Highest sales label: East 150.00
+
+Sample 2 (tied highest sales)
+Input:
+4
+Alpha 50
+Beta 75
+Gamma 75
+Delta 20
+Output:
+Total sales: 220.00
+Highest sales label: Beta 75.00
+
+Sample 3
+Input:
+2
+Jan 10.25
+Feb 30.5
+Output:
+Total sales: 40.75
+Highest sales label: Feb 30.50
