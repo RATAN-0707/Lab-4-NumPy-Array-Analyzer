@@ -140,3 +140,43 @@ Feb 30.5
 Output:
 Total sales: 40.75
 Highest sales label: Feb 30.50
+
+## Q5: Student Performance Analytics
+
+Sample 1 (topper tie, all pass)
+Input:
+3
+Asha 80 70 90 95
+Ravi 60 90 75 80
+Meera 50 85 80 100
+Output:
+Class average: 74.44
+Topper: Asha 80.00
+Students passed: 3
+Failed students: None
+
+Sample 2 (student fails because of attendance)
+Input:
+3
+Kiran 90 85 88 60
+Divya 70 65 75 90
+Arjun 55 60 50 95
+Output:
+Class average: 72.00
+Topper: Kiran 87.67
+Students passed: 2
+Failed students: Kiran
+
+Sample 3 (mixed, one failing mark)
+Input:
+3
+Zara 45 50 60 80
+Bina 35 90 85 90
+Nikhil 70 70 70 85
+Output:
+Class average: 65.56
+Topper: Nikhil 70.00
+Students passed: 2
+Failed students: Bina
+
+
