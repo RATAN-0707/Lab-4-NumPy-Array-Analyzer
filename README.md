@@ -64,10 +64,49 @@ Zara 75 85
 Arjun 75 80
 Bina 90 95
 Output:
-
-
 name  marks  attendance
  Bina     90          95
 Arjun     75          80
  Zara     75          85
 Total eligible: 3
+
+## Q3: Missing-Value Cleaning and Group Summary
+
+Sample 1
+Input:
+5
+A 10
+B 20
+A NA
+B 30
+A 20
+Output:
+Missing values filled: 1
+A 15.00
+B 25.00
+
+Sample 2
+Input:
+4
+X NA
+Y 8
+X 4
+Y NA
+Output:
+Missing values filled: 2
+X 4.00
+Y 8.00
+
+Sample 3 (no missing values)
+Input:
+4
+Math 70
+Science 80
+Math 90
+Science 60
+Output:
+Missing values filled: 0
+Math 80.00
+Science 70.00
+
+
