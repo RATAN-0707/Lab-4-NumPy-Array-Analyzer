@@ -1,3 +1,4 @@
+## Q1: NumPy Array Analyzer
 Sample 1
 Input:
 5
@@ -33,3 +34,40 @@ Mean: 2.5
 Elements at indices 1, 3, 5, ...: [ 0 10]
 After adding 5: [0 5 10 15]
 Mean (2 dp): 2.50
+
+## Q2: Pandas Filtering and Sorting
+
+Sample 1
+Input:
+3
+Asha 85 90
+Ravi 70 80
+Meera 50 95
+Output:
+name  marks  attendance
+ Asha     85          90
+Ravi     70          80
+Total eligible: 2
+
+Sample 2
+Input:
+2
+Kiran 45 90
+Divya 80 60
+Output:
+No Eligible Students
+
+Sample 3
+Input:
+3
+Zara 75 85
+Arjun 75 80
+Bina 90 95
+Output:
+
+
+name  marks  attendance
+ Bina     90          95
+Arjun     75          80
+ Zara     75          85
+Total eligible: 3
